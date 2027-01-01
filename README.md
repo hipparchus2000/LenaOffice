@@ -4,7 +4,7 @@ LenaOS's office suite: LenaWord, LenaSheet, LenaSlides,
 LenaDraw, LenaBase, LenaMath and LenaCalc. Single-file HTML
 editors, offline, no telemetry, no phone-home.
 
-Version: v1.05 (1 Jan 2027). Native format is OpenDocument
+Version: v1.06 (1 Jan 2027), LibreOffice referee fixes. Native format is OpenDocument
 (.odt/.ods/.odp/.odg/.odb/.odf) — Save keeps everything;
 File → Export As makes interchange copies (DOCX, XLSX, PPTX,
 PDF, Markdown, RTF, HTML, CSV/TSV, SVG, MathML and more,

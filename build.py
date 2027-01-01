@@ -4,8 +4,8 @@ import hashlib, os, shutil, subprocess, sys, gzip, time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-SRC = Path.home()/"workspace/lenaoffice-export-20270101/LenaOffice"  # self-contained copies, v1.05 Export As
-VERSION = "1.05"; DEBVER = "1.05-1"
+SRC = Path.home()/"workspace/apps-lo-integ/LenaOffice"  # v1.06 LibreOffice referee fixes
+VERSION = "1.06"; DEBVER = "1.06-1"
 APPS = [  # file, id, display name, blurb
  ("LenaWord.html","word","LenaWord","Documents (ODT/DOCX)"),
  ("sheet.html","sheet","LenaSheet","Spreadsheets (ODS/XLSX)"),
